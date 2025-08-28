@@ -333,27 +333,3 @@ queries = list(take(5, search_queries()))
 python -m pytest -v -s --tb=long
 ```
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Write tests for new functionality
-4. Ensure all tests pass
-5. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Support
-
-For issues and questions:
-- Create an issue in the repository
-- Check the troubleshooting section
-- Review the test examples
-
-## Acknowledgments
-
-- [Playwright](https://playwright.dev/) - Browser automation
-- [Pytest](https://pytest.org/) - Testing framework
-- [Page Object Model](https://www.selenium.dev/documentation/test_practices/encouraged/page_object_models/) - Design pattern
