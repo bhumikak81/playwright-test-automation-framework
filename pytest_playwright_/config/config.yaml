@@ -1,0 +1,29 @@
+# Browser settings
+headless: true
+slow_mo: 200
+viewport_width: 1920
+viewport_height: 1080
+
+# Timeouts
+default_timeout: 10000
+navigation_timeout: 30000
+element_timeout: 5000
+
+# Test settings
+max_retries: 3
+screenshot_on_failure: true
+video_recording: true
+
+# URLs
+base_url: "https://the-internet.herokuapp.com"
+duckduckgo_url: "https://duckduckgo.com/"
+wikipedia_url: "https://www.wikipedia.org/"
+github_url: "https://github.com/"
+
+# Credentials
+username: "tomsmith"
+password: "SuperSecretPassword!"
+
+# Anti-bot settings
+human_like_delays: true
+random_delays: true
